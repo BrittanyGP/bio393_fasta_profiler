@@ -1,0 +1,6 @@
+seq_id	length	gc_percent	ref_identity_percent	hit_summary
+seq1_reference	94	50.00	100.00	Ref match 100.00%
+seq2_snp_variant	94	48.94	98.94	Ref match 98.94%
+seq3_short_46bp	46	50.00	48.94	Ref match 48.94%
+seq4_high_gc_spike	96	100.00	11.70	Ref match 11.70%
+seq5_normal_replicate	94	50.00	100.00	Ref match 100.00%
